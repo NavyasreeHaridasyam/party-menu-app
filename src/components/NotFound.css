@@ -1,0 +1,62 @@
+/* src/pages/NotFound.css */
+
+.notfound-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  text-align: center;
+  padding: 1.5rem;
+  background: linear-gradient(to right, #fff7ed, #ffedd5);
+}
+
+.notfound-title {
+  font-size: 10rem;
+  font-weight: 900;
+  color: #f97316; /* Orange-500 */
+  text-shadow: 3px 3px 10px rgba(0, 0, 0, 0.15);
+  animation: bounce 2s infinite;
+  margin: 0;
+}
+
+.notfound-subtitle {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #1f2937; /* Gray-800 */
+  margin-top: 0.5rem;
+}
+
+.notfound-text {
+  font-size: 1rem;
+  color: #4b5563; /* Gray-600 */
+  margin-top: 1rem;
+  max-width: 400px;
+}
+
+.notfound-btn {
+  margin-top: 2rem;
+  padding: 0.75rem 1.5rem;
+  background-color: #f97316;
+  color: white;
+  border-radius: 0.75rem;
+  font-weight: 600;
+  text-decoration: none;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.15);
+  transition: all 0.3s ease-in-out;
+}
+
+.notfound-btn:hover {
+  background-color: #ea580c; /* Darker Orange */
+  transform: scale(1.05);
+}
+
+/* Bounce animation for 404 */
+@keyframes bounce {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-20px);
+  }
+}
